@@ -35,6 +35,7 @@ Si no tienes cuenta GitHub create una es gratuita y la mayoría de los desarroll
 # 4. Date a conocer, publica tu currículum en las redes.
 El buzoneo y el ir puerta por puerta con el currículum ya se acabó ahora tienes que darte a conocer por internet.
 ## 4.1 Publica tu CV en páginas de búsqueda de empleo.
+* Si en alguna página te preguntan salario deseado nunca pongas menos de 25.000 Libras anuales.
 * http://www.cv-library.co.uk/
 * https://hired.co.uk/ (Esta es mi favorita estas navidades me enviaron chocolate de regalo)
 * http://www.monster.co.uk/
