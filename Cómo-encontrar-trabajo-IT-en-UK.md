@@ -32,3 +32,37 @@ Si no tienes cuenta GitHub create una es gratuita y la mayoría de los desarroll
 * Crea unos cuantos proyecto ejemplo utilizando tecnologías que dominas y súbelos cada uno a un repositorio. (Añade estos proyectos a tu linkedIn y currículum)
 * Utilizar GitHub Pages para crear tu propia web personal. Sigue este tutorial https://pages.github.com/ y busca algún template guapo en esta web https://w3layouts.com/. Al final te puede quedar algo como esto: https://aluzardo.github.io/
 
+# 4. Date a conocer, publica tu currículum en las redes.
+El buzoneo y el ir puerta por puerta con el currículum ya se acabó ahora tienes que darte a conocer por internet.
+## 4.1 Publica tu CV en páginas de búsqueda de empleo.
+* http://www.cv-library.co.uk/
+* https://hired.co.uk/ (Esta es mi favorita estas navidades me enviaron chocolate de regalo)
+* http://www.monster.co.uk/
+* http://www.cwjobs.co.uk/
+* http://www.reed.co.uk/
+* https://skilledconnection.com/
+* http://www.oscar-recruit.com/
+* http://www.roc-search.com/
+* http://www.computerfutures.com/en/
+* http://www.meetup.com/es/Find-A-tech-Job-In-London
+* http://www.jobsite.co.uk/
+* http://www.anritsu.com/en-GB/
+* http://www.espanolesenlondres.co.uk/2015/02/webs-para-buscar-trabajo-en-el-reino-unido-ii/
+* http://www.indeed.co.uk/
+
+## 4.2 Facebook
+* Busca grupos grandes con muchos miembros, si son privados solicita entrar.
+* Los grupos tienen que tener alguna relación con lo que buscas. Ejemplo (Developers Reading, Españoles en Reading, Jobs Reading) 
+* Publica tu CV con un mensaje que diga que estás buscando trabajo pero que no parezca que estás desesperado. 
+* Algo así de sutil puede funcionar. "Hola me llamo Adolfo soy Ingeniero de Telecomunicaciones y ahora me encuentro en Inglaterra intentando mejorar mi inglés y mejorar mi carrera profesional como Web deleveloper. Más info en https://aluzardo.github.io/ "
+
+## 4.3 Twitter
+* Sigue perfiles como Jobs in Reading, Jobs in London y tambien perfiles de recruiters.
+* Retwitea ofertas de trabajo y contesta a todas las que puedas.
+* Twitea mencionando perfiles de búsqueda de trabajo o recruiters.
+
+## 4.4 LinkedIn
+* Los recruiters suelen poner mensajes buscando algún puesto de trabajo vacante. Si te interesa contesta en el mismo post, si no le interesa otros lo verán y te llamarán para ofertas parecidas. 
+* Siempre que contestes a ofertas de trabajo deja el link de tu web o enlace a tu CV.
+* Valora a los recruiters sus habilidades de recruiting. Se suelen sentir agradecidos y te buscan curro.
+* Entra en grupos linkedIn de cosas relacionadas con tus habilidades y deja constancia que existes. Publica cualquier noticia o tutorial sobre esa tecnología también puedes dejar de forma disimulada un link a tu web. Por ejemplo en un grupo de HTML o CSS, "He descubierto una web con multitud de templates https://w3layouts.com/ con estos templates puedes crear de manera sencilla y rapida proyectos como este https://aluzardo.github.io/ Saludos y espero que les sea de ayuda.
