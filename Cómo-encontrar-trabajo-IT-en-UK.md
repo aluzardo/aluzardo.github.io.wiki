@@ -66,3 +66,8 @@ El buzoneo y el ir puerta por puerta con el currículum ya se acabó ahora tiene
 * Siempre que contestes a ofertas de trabajo deja el link de tu web o enlace a tu CV.
 * Valora a los recruiters sus habilidades de recruiting. Se suelen sentir agradecidos y te buscan curro.
 * Entra en grupos linkedIn de cosas relacionadas con tus habilidades y deja constancia que existes. Publica cualquier noticia o tutorial sobre esa tecnología también puedes dejar de forma disimulada un link a tu web. Por ejemplo en un grupo de HTML o CSS, "He descubierto una web con multitud de templates https://w3layouts.com/ con estos templates puedes crear de manera sencilla y rapida proyectos como este https://aluzardo.github.io/ Saludos y espero que les sea de ayuda.
+
+## 4.5 Correo electrónico
+* Busca correos de empresas de IT y los copias en un editor de texto. 
+* Cuando tengas unos cuantos utiliza tu correo electrónico para enviar CV a todo quisqui.
+* Crea una firma con todos tus datos de contacto y asegurate que la pones en todos los correos que envías. 
