@@ -51,6 +51,7 @@ El buzoneo y el ir puerta por puerta con el currículum ya se acabó ahora tiene
 * http://www.espanolesenlondres.co.uk/2015/02/webs-para-buscar-trabajo-en-el-reino-unido-ii/
 * http://www.indeed.co.uk/
 * http://www.devport.co.uk/
+* http://www.jobserve.com/
 
 ## 4.2 Facebook
 * Busca grupos grandes con muchos miembros, si son privados solicita entrar.
