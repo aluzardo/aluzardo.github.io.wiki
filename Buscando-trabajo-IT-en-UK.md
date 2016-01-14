@@ -52,6 +52,7 @@ El buzoneo y el ir puerta por puerta con el currículum ya se acabó ahora tiene
 * http://www.indeed.co.uk/
 * http://www.devport.co.uk/
 * http://www.jobserve.com/
+* http://www.devport.co.uk/ (No permitidos agencias de reclutamiento sólo empleo directo con empresas)
 
 ## 4.2 Facebook
 * Busca grupos grandes con muchos miembros, si son privados solicita entrar.
