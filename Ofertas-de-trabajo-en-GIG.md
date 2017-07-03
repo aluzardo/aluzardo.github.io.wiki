@@ -1,5 +1,5 @@
 # Marbella
-
+_*We accept only applicants with the right to work in Spain._
 * Front End Developer - BetSpin http://grnh.se/ckw7nd1
 * Talent Acquisition Partner - GiG Central http://grnh.se/i5wqrm1
 * Country Manager, United Kingdom - GiG Gaming http://grnh.se/04136e1
@@ -16,7 +16,7 @@
 
 
 # Malta 
-
+_*We accept only applicants with the right to work in Malta._
 * Acquisition Manager - SuperLenny http://grnh.se/ebtuid1
 * Backend Developer - iGC http://grnh.se/hfk0ln1
 * Backend .Net Developer - BrandX http://grnh.se/ld20o61
