@@ -1,5 +1,5 @@
 # Marbella
-_*We accept only applicants with the right to work in Spain._
+_*We accept only applicants with the right to work in Europe/Spain._
 * Front End Developer - BetSpin http://grnh.se/ckw7nd1
 * Talent Acquisition Partner - GiG Central http://grnh.se/i5wqrm1
 * Country Manager, United Kingdom - GiG Gaming http://grnh.se/04136e1
