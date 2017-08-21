@@ -1,0 +1,1 @@
+![](http://www.gamingintelligence.com/images/Logo_lg/Gaming-Innovation-Group_New-lg.jpg)
