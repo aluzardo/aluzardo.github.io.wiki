@@ -30,21 +30,8 @@ _*We accept only applicants with the right to work in Malta._
 * GiG Gaming - Customer Support Adviser - (Finnish Speaking)http://grnh.se/5ts1ke1
 * GiG Gaming - Customer Support Adviser - (German Speaking) http://grnh.se/kbsuy71
 * GiG Gaming - Customer Support Adviser - (Norwegian Speaking)http://grnh.se/01s27f1
-* GiG Gaming - Customer Support Adviser - (Swedish Speaking) http://grnh.se/a5evsm1
-* GiG Gaming - Head of CRM http://grnh.se/7j61hy1
-* GiG Gaming - Head of Sweden http://grnh.se/lksmgv1
-* GiG Gaming - HR Business Partner http://grnh.se/sh7lun1
-* Head of Software Engineering - iGC http://grnh.se/jucqvo1
-* Director of Software  - iGC http://grnh.se/ie83xj1
-* iGC - Corporate IT Manager http://grnh.se/mpcehn1
 * iGC - Devops Engineer/Site Reliability Engineer http://grnh.se/ev1b401
-* iGC - Finance Executive http://grnh.se/x08bsy1
-* iGC - Head of Design http://grnh.se/dvp8kf1
-* iGC - HR Business Partner http://grnh.se/wyvpr61
-* iGC - Implementation Manager http://grnh.se/hpeny31
-* iGC - Product Manager - BI & Analytics http://grnh.se/wbg2e71
 * iGC - Product Manager - Sports http://grnh.se/7mwy841
-* iGC - QA Engineer http://grnh.se/qyxlh31
 * iGC - Scrum Master http://grnh.se/pkij7x1
 * iGC - QA Software Developer in Test http://grnh.se/lfj2ey1
 * iGC - SQL Data Developer http://grnh.se/bmfa251
