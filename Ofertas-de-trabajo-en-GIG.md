@@ -1,19 +1,25 @@
 # Marbella
 _*We accept only applicants with the right to work in Europe/Spain._
-* Front End Developer - BetSpin http://grnh.se/ckw7nd1
-* UI Developer - GiG Gaming http://grnh.se/02ajov1
-* Talent Acquisition Partner - GiG Central http://grnh.se/i5wqrm1
-* Country Manager, United Kingdom - GiG Gaming http://grnh.se/04136e1
-* JavaScript Developer - GiG Gaming http://grnh.se/etf7ou
-* Sweden Marketing Manager - GiG Gaming http://grnh.se/wg6b1f1
-* Managing Director Thrills - GiG Gaming http://grnh.se/dqhy4r1
-* Performance Engineer - GiG Gaming http://grnh.se/gcaevi1
-* PPC Manager - GiG Gaming http://grnh.se/bxe3dp1
-* Quality Assurance Engineer - GiG Gaming http://grnh.se/fd1xao
-* SEO Manager - GiG Gaming http://grnh.se/r5s8p41
-* Golang Developer - GiG Gaming http://grnh.se/0nvyjx1
-* NodeJS Developer - GiG Gaming http://grnh.se/8xjcnk
-* B2B Support & Payments Agent - iGC http://grnh.se/am18h71
+* B2B Support Manager https://grnh.se/qiorh3hy1
+* 2D Artist https://grnh.se/plpmi0d11
+* 3D Artist https://grnh.se/m2xyuaqd1
+* Animator https://grnh.se/qvhifw221
+* Backend Game Developer https://grnh.se/pq4up6ru1
+* Front End HTML5 Game Developer https://grnh.se/opl64i4e1
+* Game Producer https://grnh.se/0gm60s7s1
+* Graphic Designer https://grnh.se/rbbknktf1
+* Quality Assurance Tester https://grnh.se/irsfvvgb1
+* JavaScript Developer https://grnh.se/etf7ou
+* Compliance Operations Agent https://grnh.se/7noi65ce1
+* Performance Engineer https://grnh.se/gcaevi1
+* Quality Assurance Engineer https://grnh.se/fd1xao
+* Dev Team Lead Thrills https://grnh.se/pjed44dc1
+* UI Developer https://grnh.se/02ajov1
+* We Love Code Developer https://grnh.se/0nvyjx1
+* Product Designer https://grnh.se/ol1tfqnv1
+* Risk and Fraud Analyst https://grnh.se/dax4gt8w1
+
+* Open Application https://grnh.se/efqn161
 
 
 # Malta 
@@ -65,3 +71,5 @@ _*We accept only applicants with the right to work in Malta._
 * Kaboo - Norwegian VIP Coordinator http://grnh.se/qbfhwp1
 * NOC Support Engineer - iGC http://grnh.se/glnu1p1
 * Rizk - English Content Writer http://grnh.se/1iy3nl1
+
+* Open Application https://grnh.se/efqn161
